@@ -6,10 +6,10 @@
   "description": "Author and present ordinary Markdown decks with synchronized preview and local autoplay.",
   "publisher": {
     "name": "Denote",
-    "url": "https://github.com/mbianchidev/denote"
+    "url": "https://github.com/denote-io/denote"
   },
   "license": "MIT",
-  "repository": "https://github.com/mbianchidev/denote",
+  "repository": "https://github.com/denote-io/denote-presentations",
   "icon": "icon.svg",
   "category": "diagrams-visualization",
   "compatibility": {
